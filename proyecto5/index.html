@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!--se utiliza input radio(que van a estar ocultos al inicio del body para la navegacion)-->
+    <input type="radio" name="navegacion" id="tab-inicio" class="tab-input" checked>
+
+    <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">
+
+    <input type="radio" name="navegacion" id="tab-servicios" class="tab-input">
+
+    <input type="radio" name="navegacion" id="tab-portafolio" class="tab-input">
+
+     <input type="radio" name="navegacion" id="tab-contacto" class="tab-input">
+
+     <!--header superior-->
+     <header>
+        <div class="logo-area">
+            <img src="https://cdn.memegenerator.es/imagenes/memes/full/33/41/33418038.jpg" alt=""><!--para poner una imagen como logo-->
+            <h1>Mi Sitio Web</h1>
+        </div>
+        <div class="header-info">
+            <span>Panel de Control </span>
+        </div>
+     </header>
+
+     <!--contenedor general de la pagina-->
+     <div class="app-container">
+         <!--navegacion lateral(en este caso a la izq)-->
+         <aside>
+            <h3>Menu Principal</h3>
+            <label for="tab-inicio" class="tab-label">Inicio</label>
+            <label for="tab-nosotros" class="tab-label">Nosotros</label>
+            <label for="tab-servicios" class="tab-label">Servicios</label>
+            <label for="tab-portafolio" class="tab-label">portafolio</label>
+            <label for="tab-contacto" class="tab-label">contacto</label>
+         </aside>
+         <main><!--etiqueta para contenido principal-->
+
+            <!--panel de inicio-->
+            <div id="panel-inicio" class="content-panel">
+                <h2>Bienvenido a nuestro sitio web</h2>
+                <p>Somos una empresa comprometida con ofrecer
+                    soluciones de calidad. Conoce quiénes somos,
+                    nuestros servicios y algunos de nuestros proyectos.</p>
+                    <img class="imagen-inicio" src="img/imagen-para-inicio.jpg" alt="">
+            </div>
+
+            <!--panel de nosotros-->
+            <div id="panel-nosotros" class="content-panel">
+                <h2>Sobre Nosotros</h2>
+                <p class="descripcion-nosotros">
+                conoce la misión y la visión de nuestra empresa, además de el equipo de personas que hace posible nuestro trabajo.</p>
+                <!--mision y vision-->
+
+                <div class="contenedor-dos">
+                    <section class="recuadro">
+                        <h3>Misión</h3>
+                        <p>Nuestra misión es ofrecer servicios de calidad, buscando satisfacer las necesidades de nuestros clientes.</p>
+                    </section>
+                    <section class="recuadro">
+                        <h3>Visión</h3>
+                        <p>Nuestra visión es crecer como empresa, ser reconocidos por nuestro trabajo y construir relaciones de confianza con nuestros clientes.</p>
+                    </section>
+                </div>
+                <hr class="separador-equipo">
+
+                <!--equipo trabajo-->
+                <section class="equipo">
+                    <h2>Nuestro equipo de trabajo</h2>
+                    <div class="equipo-trabajo">
+                        <!--trabajador 1-->
+
+                        <article class="trabajador">
+                            <img src="img/trabajador-1.jpg" alt="">
+                            <h3>Alejandro Pérez</h3>
+                            <p>Líder Técnico</p>
+                        </article>
+
+                        <!--trabajador 2-->
+                         <article class="trabajador">
+                            <img src="img/trabajador-2.jpg" alt="">
+                            <h3>Luisa Correa</h3>
+                            <p>Diseñadora</p>
+                        </article>
+
+                        <!--trabajador 3-->
+                         <article class="trabajador">
+                            <img src="img/trabajador-3.jpg" alt="">
+                            <h3>Saray Ramírez</h3>
+                            <p>Desarrolladora Web</p>
+                        </article>
+                        
+                    </div>
+                </section>
+
+
+            </div>
+            <!--panel de servicios-->
+            <div id="panel-servicios" class="content-panel">
+                <h2>Nuestros Servicios</h2>
+                <section class="recuadro">
+                    <h3>Servicios que ofrecemos</h3>
+                    <p>En nuestra empresa ofrecemos soluciones tecnológicas integrales adaptadas a las necesidades de cada cliente, combinando desarrollo moderno y bases de datos robustas. Nos especializamos en:</p>
+                    <ul class="Lista-servicios">
+                         <li>
+                            <strong>Desarrollo Frontend:</strong>
+                            Creación de interfaces web atractivas, responsivas y accesibles utilizando HTML y CSS para garantizar una experiencia de usuario fluida en cualquier dispositivo.
+                        </li>
+
+                        <li>
+                            <strong>Desarrollo Backend:</strong>
+                            Construcción de la lógica de servidores, automatizaciones y procesamiento de datos eficiente empleando Python.
+                        </li>
+
+                        <li>
+                            <strong>Gestión de Bases de Datos:</strong>
+                            Diseño, modelado y administración segura de bases de datos relacionales para asegurar la integridad y disponibilidad de la información de tu negocio.
+                        </li>
+
+                        <li>
+                            <strong>Interactividad y Dinamismo:</strong>
+                            Implementación de funcionalidades avanzadas y dinamismo en el lado del cliente mediante JavaScript.
+                        </li>
+                    </ul>
+                </section>
+
+            </div>
+            <!--panel de portafolio-->
+            <div id="panel-portafolio" class="content-panel">
+                <h2>portafolio de proyectos</h2>
+                <p> Estos son algunos ejemplos de nuestros trabajos.</p>
+                <div class="portafolio">
+                    <!--proyectos-->
+                    <article class="proyecto">
+                        <img src="img/Captura de pantalla 2026-10-20 161957.png" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 1</h3>
+                            <p>Inicio de página web basica creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Captura de pantalla 2026-10-20 162013.png" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 2</h3>
+                            <p>Página de inicio para una empresa de soluciones creada con HTML y CSS .</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Captura de pantalla 2026-10-20 162027.png" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 3</h3>
+                            <p>Pestaña de contacto creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Captura de pantalla 2026-10-20 162046.png" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 4</h3>
+                            <p>Página principal creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Servicio-5.jpg" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 5</h3>
+                            <p>Generación de código en Visual Studio Code.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Servicio-6.jpg" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 6</h3>
+                            <p>Página principal para empresa de marketing,creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Servicio-7.jpg" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 7</h3>
+                            <p>Página principal para empresa,creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <img src="img/Servicio-8.jpg" alt="">
+                        <div class="proyecto-info">
+                            <h3>Proyecto 8</h3>
+                            <p>Página principal para aereolínea,creada con HTML y CSS.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+            <!--panel de contacto-->
+            <div id="panel-contacto" class="content-panel">
+                <h2>Contactanos</h2>
+                <p>Aquí encontrarás nuestra información de contacto y nuestra ubicación.</p>
+                 <div class="contacto-contenedor">
+
+                    <aside class="info-contacto">
+                        <h2>Información de contacto</h2>
+                        <p><strong>Dirección:</strong>
+                            Calle falsa 123
+                        </p>
+                        <p>
+                            <strong>Teléfono:</strong>
+                            243 666 456
+                        </p>
+                        <p>
+                            <strong>Correo:</strong>
+                            miweb@.com
+                        </p>
+                        <p>
+                            <strong>Horario:</strong>
+                            Lunes a viernes, 9:00 - 18:00
+                        </p>
+                        <div class="mapa">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d31728.306243256226!2d-75.5695616!3d6.258688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1791923674145!5m2!1ses-419!2sco"
+                                width="100%"
+                                height="260"
+                                style="border:0;"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
+                        </div>
+                    </aside>
+                 </div>
+            </div>
+
+
+         </main>
+    </div>
+    
+</body>
+</html>

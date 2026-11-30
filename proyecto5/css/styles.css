@@ -1,0 +1,237 @@
+/*reset basico*//*asterisco es comodin que indica todo(apliquese a td el document*/
+*{/*TODO*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/*para q el margin y el padding no le afecten las medidas q ya pusimos*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*ponemos html para q coja todo el html*/
+html,body{
+    background-color: #f4f6f9;
+    color: #333;
+    height: 100%;
+    overflow: hidden;/*el overflow es para q quede todo en una misma parte,(encierra el contenido) y evitar q la pagina genere skrull hacia abajo)(lo utilizamos cuando heihgt es 100)*/
+}
+
+    /*ocultar los input radio*/
+    .tab-input{
+        display: none;
+    }
+
+    /*header*/
+    header{
+        position: fixed;/*no se va a ocultar ni a mover nunca*/
+        top: 0;/*para que quede a raz con la parte de arriba(cero espacio de la ventana hacia abajo*/
+        left: 0;
+        width: 100%;
+        height: 70px;   
+        background-color: rgb(250, 5, 5);
+        color: white;
+        z-index: 100;/*entre mayor mas sobresale este elemento sobre los demas*/
+        padding: 0.20px;    
+        box-shadow: 0 5px 15px rgba(171, 21, 21, 0.5)/*sombra que se ve debajo del panel*/
+
+    }
+
+
+    .logo-area{
+        float: left;    
+        height: 100%;
+        display:flex;
+        align-items: center;/*alinea los elementos al centro*/
+        gap: 15px; /*separacion equitativa del espacio entre elementos*/
+    }
+
+    .logo-area img{
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        border: 2px solid #38bdf8;
+        object-fit: cover; /*llenar el espacio*/
+    }
+
+    .logo-area h1{
+        font-size: 1.2rem;/*toma la m como la letra mas ancha de abcdario y 1 em o rem equivale a 16px*/
+        font-weight: 600;
+    }
+
+    .header-info{
+        float: right;
+        height: 100%;
+        line-height: 70px;
+        font-size: 0.9;
+        color: beige;
+        margin-right: 15px;
+    }
+
+    /*contenedor general de la pagina*/
+    .app-container{
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        left: 0;
+        right:0;
+        top: 70px;
+    }
+
+    /*navegacion lateral izq*/
+    aside:not(.info-contacto){
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 270px;
+        background-color: rgb(171, 21, 21, 0.5);
+        border-right: 1px solid #fc0303;
+        padding: 25px 0;
+        overflow-y: auto;/*la Y es por la posicion referente al plano cartesiano*/
+    }
+
+    aside:not(.info-contacto) h3{
+        font-size: 0.8rem;
+        text-transform: uppercase;/*mayuscula uppercase, minuscula lowercase, primera letra mayuscula capitalize*/
+        letter-spacing: 1px;/*espacio entre las letras*/
+        color: rgb(250, 248, 248);
+        padding: 0 25px 15px;
+    }
+
+    .tab-label{
+        display: block;
+        padding: 14px 25px;
+        color: rgb(255, 255, 255);
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        border-left: 4px solid transparent;
+        user-select: none;
+    }
+
+    .tab-label:hover{
+        background-color: beige ;
+        color: rgb(249, 247, 247);
+    }
+
+    /*contenedor de la derecha*/
+    main{
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 275px;
+        right: 0;
+        background-color:#f4f6f9 ;
+        padding: 30px;
+        overflow-y: auto;/*para que sen determinado caso el scroll solo se vea dentro del recuadro*/
+    }
+
+    .content-panel{
+        display: none;
+        background: #f4f6f9;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow:0 4px 12px  #fc0303 ;
+    }
+
+    .content-panel h2{
+        color: black;
+        margin-bottom: 18px;
+        font-size: 1.8rem;
+
+    }
+
+    .content-panel p{
+        color: #fc0303;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+    /* Recuadros*/
+    .recuadro {
+    background-color: #f8fafc;
+    padding: 22px;
+    border-radius: 9px;
+    border: 1px solid #e2e8f0;
+    box-shadow: none;
+    }
+    .recuadro h3 {
+    color: #3569c8;
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+    }
+    .recuadro p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    }
+    .recuadro p:last-child{
+    margin-bottom: 0;
+    }
+    /*recuadro2*/
+    .contenedor-dos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+    }
+
+    /*inicio*/
+    .imagen-inicio {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;
+    }
+
+    /*nosotros*/
+    #panel-nosotros {
+    background-color: white;
+    }
+    #panel-nosotros .descripcion-nosotros {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    }
+    /*mision y vision*/
+    #panel-nosotros .contenedor-dos{
+    width: 100%;
+    overflow: hidden;
+    }
+    #panel-nosotros .contenedor-dos.recuadro {
+    float: left;
+    width: 48%;
+    min-height: 130px;
+    }
+    #panel-nosotros .contenedor-dos .recuadro:first-child {
+    margin-right: 4%;
+    }
+
+
+
+
+
+    /*selectores de estado cambiar de vista*/
+
+    /*estilo para el boton activado del menu*/
+    #tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+    #tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+    #tab-servicios:checked ~ .app-container aside label[for="servicios"],
+    #tab-portafolio:checked ~ .app-container aside label[for="tab-portafolio"],
+    #tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]
+    {
+        background-color: black;
+        color: #fc0303;
+        border-left-color: aqua;
+    }
+
+    /*mostrar el panel correspondiente*/
+    #tab-inicio:checked ~ .app-container main #panel-inicio,
+    #tab-nosotros:checked ~ .app-container main #panel-nosotros,
+    #tab-servicios:checked ~ .app-container main #panel-servicios,
+    #tab-portafolio:checked ~ .app-container main #panel-portafolio,
+    #tab-contacto:checked ~ .app-container main #panel-contacto
+    {
+        display: block;
+        animation: fadeIn 0.3s ease-in-out;
+    }

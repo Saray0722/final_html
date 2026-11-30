@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto</title>
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <!--logo y menu-->
+    <header>
+        <div class="logo">Repostería🧁</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="#">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+    </header>
+    <!--titulo de la pagina-->
+    <section class="titulo-pagina">
+        <h1>contáctanos</h1>
+        <p>¿tienes alguna duda? Escribenos y te responderemos lo antes posible</p>
+    </section>
+    <!--formulario de contacto-->
+    <div class="contenedor">
+        <!--formulario de contacto-->
+        <section class="formulario">
+            <h2>Envianos un mensaje</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" />
+                
+                <label for="correo">Correo Electronico</label>
+                <input type="text" name="correo" id="correo" />
+
+                <label for="asunto">Asunto</label>
+                <input type="text" name="asunto" id="asunto" />
+
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" rows="5"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+                <aside class="info-contacto">
+                    <h2>Informacion de contacto</h2>
+                    <p><strong>direccion:</strong>calle falsa 123</p>
+                    <p><strong>Telefono:</strong>243 666 456</p>
+                    <p><strong>Correo:</strong>reposteria@.com</p>
+                    <p><strong>horario:</strong>lunes a viernes, 9:00 - 20:00</p>
+                    <div class="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d31728.306243256226!2d-75.5695616!3d6.258688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1791923674145!5m2!1ses-419!2sco" width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+                </aside>  
+    </div> 
+            <footer>
+                <p> &copy; 2026 Repostería  |  Terminos  |  Privacidad  |  Redes sociales</p>
+            </footer>
+            <button id="boton-tema">dark mode</button>
+            <script src="js/app.js"></script>
+        
+
+    
+</body>
+</html>
